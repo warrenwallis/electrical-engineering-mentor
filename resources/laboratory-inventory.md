@@ -12,4 +12,8 @@ Ownership and availability are unverified. Confirm before procurement.
 | Breadboard and passive components | To confirm |
 | STM32 development board and debugger | To confirm |
 
+| RF VNA (e.g., suitable NanoVNA) | To confirm later |
+| Compatible 50 Ω calibration standards, coax and terminations | To confirm later |
+| Spectrum analyzer / receive-only SDR (optional) | To confirm later |
+
 Record model, ratings, calibration status and relevant limitations. Purchase only as projects require.

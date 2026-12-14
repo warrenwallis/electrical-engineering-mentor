@@ -20,6 +20,9 @@ This public file defines assessment criteria, not individual scores.
 | Sensors and DSP | EE-003 | 3–4 |
 | Serial communication and real-time systems | EE-004 | 4–5 |
 | Modeling, classical and modern controls | EE-005 | 4–5 |
+| Discrete transistor design and active filters | EE-000, EE-003 | 3–4 |
+| Electromagnetics and transmission lines | EE-007 | 3 |
+| RF matching, Smith charts and S-parameter measurement | EE-007 | 3–4 |
 | Verification, documentation and safety | All projects | 4 |
 
 Targets are aspirational, not awarded levels. Assess via independent problem solving, design justification, lab demonstrations and technical defense. Keep learner-specific ratings and supporting private feedback separately.

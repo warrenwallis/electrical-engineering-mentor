@@ -8,4 +8,10 @@
 - Nise — Control Systems Engineering.
 - Åström and Murray — Feedback Systems.
 
+## RF and electromagnetics
+- David M. Pozar — Microwave Engineering (principal RF text).
+- Fawwaz T. Ulaby and Umberto Ravaioli — Fundamentals of Applied Electromagnetics.
+- Reinhold Ludwig and Gene Bogdanov — RF Circuit Design: Theory and Applications.
+- Constantine A. Balanis — Antenna Theory: Analysis and Design.
+
 Use legally obtained copies; no textbook content is reproduced here.

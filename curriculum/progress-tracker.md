@@ -10,6 +10,7 @@ Public milestone status only; individual grades, weaknesses and candid assessmen
 | EE-003 | Planned | — |
 | EE-004 | Planned | — |
 | EE-005 | Planned | — |
+| EE-007 | Planned | — |
 | EE-006 | Planned | — |
 
 Allowed states: Planned, Ready, In progress, Review, Accepted, Blocked. Acceptance requires linked evidence and documented limitations. No projects or competencies are claimed complete.
