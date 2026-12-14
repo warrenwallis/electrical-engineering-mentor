@@ -1,0 +1,13 @@
+# Local/private records (not a substitute for reviewing staged files)
+private/
+.local/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+*.kicad_prl
+*-backups/
