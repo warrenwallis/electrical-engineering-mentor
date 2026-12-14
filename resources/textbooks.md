@@ -8,6 +8,12 @@
 - Nise — Control Systems Engineering.
 - Åström and Murray — Feedback Systems.
 
+## Signals and Systems
+- Alan V. Oppenheim and Alan S. Willsky, with S. Hamid Nawab — Signals and Systems (principal text).
+- B. P. Lathi — Linear Systems and Signals.
+- Alan V. Oppenheim and Ronald W. Schafer — Discrete-Time Signal Processing.
+- Richard G. Lyons — Understanding Digital Signal Processing.
+
 ## RF and electromagnetics
 - David M. Pozar — Microwave Engineering (principal RF text).
 - Fawwaz T. Ulaby and Umberto Ravaioli — Fundamentals of Applied Electromagnetics.

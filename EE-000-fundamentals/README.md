@@ -16,6 +16,9 @@ Topics: DC and nodal/mesh analysis; Thévenin/Norton; RC/RL/RLC transients; AC p
 
 Hand calculations, simulations and practical low-voltage labs where appropriate. Derive device and circuit models, justify bias and component values, measure gain and frequency response, compare against predictions. Assess active-circuit understanding before hardware design; adapt sequencing and duration to demonstrated competency and instrument availability. These modules do not require mastery of every analog topology before beginning EE-001; remaining gaps must be recorded and remediated as needed.
 
+## Relationship to EE-008
+Retain the existing five-week scope and introductory circuit dynamics, Laplace transforms and frequency response. EE-008 follows EE-000 and develops general continuous/discrete signal analysis and LTI systems in depth. Preserve all existing assignments and assessment evidence.
+
 ## First diagnostic (unsolved)
 An ideal 10 V source feeds R1 = 1 kΩ in series with R2 = 2 kΩ and R3 = 3 kΩ in parallel to ground. Node A is the junction after R1. Calculate equivalent resistance, source current, node voltage, branch currents and individual/source powers. Show work and check conservation. Then solve by nodal analysis, predict open/short/load changes, and find the Thévenin/Norton equivalent seen by R3.
 

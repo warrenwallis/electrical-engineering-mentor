@@ -5,6 +5,7 @@ Public milestone status only; individual grades, weaknesses and candid assessmen
 | ID | State | Evidence |
 |---|---|---|
 | EE-000 | Ready to start | Diagnostic not yet submitted |
+| EE-008 | Planned | — |
 | EE-001 | Planned | — |
 | EE-002 | Planned | — |
 | EE-003 | Planned | — |

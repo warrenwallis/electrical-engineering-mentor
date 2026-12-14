@@ -7,6 +7,7 @@ A project-based curriculum in electrical engineering, with emphasis on embedded 
 | ID | Program | Baseline duration |
 |---|---|---:|
 | [EE-000](EE-000-fundamentals/) | Electrical Engineering Fundamentals | 5 weeks |
+| [EE-008](EE-008-signals-and-systems/) | Signals and Systems | 4 weeks |
 | [EE-001](EE-001-embedded-hardware/) | Custom STM32 Development Board | 4 weeks |
 | [EE-002](EE-002-power-electronics/) | DC-DC Switching Power Converter | 4 weeks |
 | [EE-003](EE-003-sensors-and-dsp/) | Athletic Motion Analysis System | 5 weeks |
@@ -15,7 +16,7 @@ A project-based curriculum in electrical engineering, with emphasis on embedded 
 | [EE-007](EE-007-rf-and-microwave/) | RF and Microwave Engineering | 6 weeks |
 | [EE-006](EE-006-portfolio/) | Portfolio and Interview Preparation | 2 weeks |
 
-The 41-week schedule assumes 8–12 hours per week. Advancement depends on demonstrated competency, not elapsed time.
+The 45-week schedule assumes 8–12 hours per week. Advancement depends on demonstrated competency, not elapsed time.
 
 ## Program documentation
 
@@ -34,4 +35,4 @@ This is a public repository. Do not commit personal assessment details, credenti
 
 ## Status
 
-Curriculum v1.1: expanded analog fundamentals and added RF; EE-000 is the first course. No physical hardware or experimental performance is claimed.
+Curriculum v1.2: expanded analog fundamentals, RF, and a dedicated Signals and Systems course; EE-000 is the first course. No physical hardware or experimental performance is claimed.

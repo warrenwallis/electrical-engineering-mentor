@@ -8,6 +8,11 @@
 - [University of Michigan CTMS](https://ctms.engin.umich.edu/CTMS/) — classical and modern control.
 - [MIT Underactuated Robotics](https://underactuated.csail.mit.edu/) — nonlinear control.
 
+## Signals and Systems tools (planned)
+- Python, NumPy, SciPy and Matplotlib — signal generation, convolution, spectral analysis and filter verification.
+- LTspice and existing low-voltage laboratory instruments — RC pulse, step and frequency response measurements.
+- Use Python reference implementations before library implementations for assigned fundamentals; record sampling parameters, transform conventions and numerical limitations.
+
 ## RF tools (planned)
 - Qucs-S — circuit/network simulation with appropriate models.
 - scikit-rf — S-parameter processing and Smith charts.
